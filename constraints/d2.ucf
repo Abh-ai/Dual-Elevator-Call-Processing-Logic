@@ -1,0 +1,32 @@
+# Cmod S6 Rev A.0 | d2 | PARTIAL constraints for Xilinx ISE
+# FPGA-GCLK on N8, Digilent schematic page 3. 8 MHz = 125 ns.
+# Do not program the board with unresolved I/O assignments.
+NET "clk" LOC = "N8" | IOSTANDARD = LVCMOS33;
+NET "clk" TNM_NET = "clk";
+TIMESPEC "TS_clk" = PERIOD "clk" 125 ns HIGH 50%;
+
+# Replace each placeholder with the actual FPGA package pin, verify the
+# electrical standard and uncomment only after checking the wiring.
+# NET "rst" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "call_btn<0>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "call_btn<1>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "call_btn<2>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "call_btn<3>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "pending<0>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "pending<1>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "pending<2>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "pending<3>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "UP1" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "DW1" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "ST1" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "UP2" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "DW2" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "ST2" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift1_led<0>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift1_led<1>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift1_led<2>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift1_led<3>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift2_led<0>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift2_led<1>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift2_led<2>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
+# NET "lift2_led<3>" LOC = "<PACKAGE_PIN>" | IOSTANDARD = LVCMOS33;
